@@ -31,10 +31,15 @@ Additional benefits include:
 * SQL Development Sessions
 
 📅 **Batch Starts:** 8 August 2026
+
 ⏱️ **Duration:** 60 Days
+
 🕢 **Timing:** 7:30 AM – 9:30 AM IST
+
 💰 Training Fee:
+
           ₹25,000 (INR)
+          
           $260 (USD)
 
 If you're planning to build or strengthen your career as a **SQL Server DBA** or **Azure SQL DBA**, I'd recommend attending the **demo sessions** first. 
